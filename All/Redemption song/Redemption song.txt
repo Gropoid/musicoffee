@@ -11,5 +11,9 @@ Redemption Song
 
 [Chorus]
 |D   .   .   .   |G   .   .   .   |C   .   .   .   |G   .   .   .   |
-|C   .   .   .   |Em  .   .   .   |C   .   .   .   |G   .   .   .   |
-|C   .   .   .   |G   .   .   .   |C   .   .   .   |G   .   .   .   |
+|C   .   .   .   |Em  .   .   .   |C   .   (D) .   |G   .   .   .   |
+|C   .   (D) .   |G   .   .   .   |C   .   (D) .   |G   .   .   .   |
+
+[Bridge]
+|Em  .   .   .   |C   .   D   .   |Em  .   .   .   |C   .   D   .   |
+|Em  .   .   .   |C   .   D   .   |Em  .   .   .   |C   .   D   .   |
