@@ -1,0 +1,25 @@
+Que nadie sepa mi sufrir -
+
+? BPM
+Key: Dm
+
+Structure :
+Intro - Estrofa - Choro - Estrofa - Choro
+
+[Intro]
+da da da da da tada tada dada tada tada tada dada tada Daa
+ tada tada dada tada tada tada dada tada Daa
+
+[Estrofa]
+|Dm  .   .   |D7  .   .   |Gm  .   .   |Gm  .   .   |
+|C7  .   .   |.   .   .   |F   .   .   |.   .   .   |
+|A7  .   .   |.   .   .   |Dm  .   .   |.   .   .   |
+|A7  .   .   |.   .   .   |Dm  .   .   |F   G   G#  |
+|A7  .   .   |.   .   .   |Dm  .   .   |.   .   .   |
+|A7  .   .   |.   .   .   |Dm  .   .   |.   .   .   |
+
+[Choro]
+|C7  .   .   |.   .   .   |F   .   .   |.   .   .   |
+|C7  .   .   |.   .   .   |F   .   .   |.   .   .   |
+|A7  .   .   |.   .   .   |Dm  .   .   |.   .   .   |
+|Bb  .   .   |A   .   .   |Bb  .   .   |A   .   .   |
